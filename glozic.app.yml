@@ -1,0 +1,12 @@
+version: 1
+app:
+    id: 6af9654310e2e0001dc01619
+    name: web
+    slug: web
+tenant:
+    host: dynamo-dev
+git:
+    remote: 'https://github.com/kokkoon/Dynamo.git'
+    defaultBranch: main
+    syncPath: Pages
+pages: []
