@@ -9,4 +9,16 @@ git:
     remote: 'https://github.com/kokkoon/Dynamo.git'
     defaultBranch: main
     syncPath: Pages
-pages: []
+pages:
+    -
+        pageId: 6af9656910e2e0001dc01623
+        pageName: en
+        pathName: /home
+        pathId: 6afa555010e2e0001dc01ad4
+        localPath: Pages/-home/en
+        manageAtLocal: true
+        contentHash:
+            html: 'sha256:16899957c934c5f1b9061423b00df03b71316d57d11a20a6a16c9fc4d33327d5'
+            css: 'sha256:8a18d53ba98bb57528beb2abc01847a058ac62a6256ca491e5c5df22333475a0'
+            js: 'sha256:ea8382f69749af5501af7cdb29df5c3c49cfef2697610656ce01c30299ddd610'
+        lastSyncedAt: 2026-12-17T06:28:10.428Z
