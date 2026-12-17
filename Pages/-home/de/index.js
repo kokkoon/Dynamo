@@ -60,9 +60,9 @@
   }
 
   // -----------------------------------------------------------------------
-  // 1. URL-BASED MULTI-LANGUAGE DETECTION & ROUTER (EN / ZH / ID / DE / JA)
+  // 1. URL-BASED MULTI-LANGUAGE DETECTION & ROUTER (EN / ZH / ID / DE / JA / TH)
   // -----------------------------------------------------------------------
-  const supportedLangs = ['en', 'zh', 'id', 'de', 'ja'];
+  const supportedLangs = ['en', 'zh', 'id', 'de', 'ja', 'th'];
 
   function getCurrentLang() {
     const pathSegments = window.location.pathname.split('/').filter(Boolean);
@@ -71,9 +71,16 @@
   }
 
   const currentLang = getCurrentLang();
-  const currencySymbol = currentLang === 'de' ? '€' : currentLang === 'ja' ? '¥' : '$';
+  const currencySymbol =
+    currentLang === 'de' ? '€' : currentLang === 'ja' ? '¥' : currentLang === 'th' ? '฿' : '$';
   const numberLocale =
-    currentLang === 'de' ? 'de-DE' : currentLang === 'ja' ? 'ja-JP' : 'en-US';
+    currentLang === 'de'
+      ? 'de-DE'
+      : currentLang === 'ja'
+        ? 'ja-JP'
+        : currentLang === 'th'
+          ? 'th-TH'
+          : 'en-US';
 
   function formatMoney(amount) {
     if (currentLang === 'ja') {
@@ -95,6 +102,7 @@
     id: 'ID',
     de: 'DE',
     ja: '日本語',
+    th: 'ไทย',
   };
 
   function syncActiveLangDropdown() {
@@ -188,7 +196,7 @@
   });
   
   // -----------------------------------------------------------------------
-  // AUTO-NORMALIZE HEADER BREAKPOINTS & PRODUCTS LINK ACROSS ALL 5 PAGES
+  // AUTO-NORMALIZE HEADER BREAKPOINTS & PRODUCTS LINK ACROSS ALL 6 PAGES
   // -----------------------------------------------------------------------
   (function normalizeHeaderMenu() {
     const header = document.getElementById('dalemao-header') || document.querySelector('header');
@@ -206,7 +214,7 @@
       }
     });
 
-    // 2. Ensure localized "Products" link exists in desktop <nav> on all 5 pages
+    // 2. Ensure localized "Products" link exists in desktop <nav> on all 6 pages
     const nav = header.querySelector('nav');
     const productLabels = {
       en: 'Products',
@@ -214,6 +222,7 @@
       id: 'Produk',
       de: 'Produkte',
       ja: '製品一覧',
+      th: 'ผลิตภัณฑ์',
     };
     if (nav && !nav.querySelector(`a[href*="/page/products/"]`)) {
       const prodLink = document.createElement('a');
@@ -291,7 +300,7 @@
     { passive: true }
   );
 
-  const mobileLangCodes = { en: 'EN', zh: '中文', id: 'ID', de: 'DE', ja: '日本語' };
+  const mobileLangCodes = { en: 'EN', zh: '中文', id: 'ID', de: 'DE', ja: '日本語', th: 'ไทย' };
   const mobileLangLabel = document.getElementById('mobile-lang-label');
   if (mobileLangLabel) {
     mobileLangLabel.textContent = mobileLangCodes[currentLang] || 'EN';
@@ -439,6 +448,28 @@
       aiOwnerQ: 'オーナーモード：「今週動きが鈍い商品は？」',
       aiOwnerA:
         '<strong>AI分析インサイト：</strong>抹茶チーズケーキが15時以降24%減少しています。キオスクとサイネージで「アイスラテ午後セット（¥590）」として自動提案しますか？',
+    },
+    th: {
+      kioskSource: 'คีออสก์ k01 • ครัว',
+      paidPrefix: 'ชำระแล้ว',
+      newBadge: 'ใหม่',
+      inPrepBtn: '▶ กำลังเตรียม',
+      readyBtn: '✓ พร้อมเสิร์ฟ',
+      zeroLockIn: 'ไม่มีข้อผูกมัดค่าสมัครสมาชิก • ใช้งานได้บนหน้าจอ Android ทุกเครื่อง',
+      launchScreen: 'เริ่มใช้งานบนหน้าจอของคุณ →',
+      screenSingular: 'หน้าจอ',
+      screenPlural: 'หน้าจอ',
+      pushedBtn: '✓ ส่งไปยัง 4 สาขาแล้ว!',
+      pushDefaultBtn: '🚀 ส่งเมนูด้วยคลิกเดียว',
+      downloadingBtn: '✓ กำลังดาวน์โหลด...',
+      copiedBtn: 'คัดลอกแล้ว!',
+      copyDefaultBtn: 'คัดลอกคำสั่ง',
+      aiHalalQ: '"น้ำซุปฮาลาลและปราศจากถั่วไหม?"',
+      aiHalalA:
+        'ใช่! <strong>น้ำซุปสาหร่ายและน้ำซุปไก่ใส</strong>ของเราได้รับการรับรองฮาลาล 100% และปราศจากถั่ว เรากรองเมนูที่มีซอสถั่วลิสงออกให้แล้ว',
+      aiOwnerQ: 'โหมดเจ้าของร้าน: "เมนูไหนขายช้าในสัปดาห์นี้?"',
+      aiOwnerA:
+        '<strong>ข้อมูลเชิงลึกจาก AI:</strong> ยอดขาย Matcha Cheesecake ลดลง 24% หลัง 15:00 น. แนะนำให้จัดเป็นชุดคู่กับ Iced Kopi Latte (฿207) บนหน้าจอคีออสก์และป้ายดิจิทัลโดยอัตโนมัติหรือไม่?',
     },
   };
 
@@ -1002,7 +1033,7 @@
     const slider = document.getElementById('terminal-slider');
     if (!slider) return;
     const screens = parseInt(slider.value, 10);
-    const monthlyRate = currentLang === 'ja' ? 12000 : 120;
+    const monthlyRate = currentLang === 'ja' ? 12000 : currentLang === 'th' ? 4200 : 120;
     const threeYearCost = screens * monthlyRate * 36;
 
     const labelEl = document.getElementById('terminal-count-label');
