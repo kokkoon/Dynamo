@@ -34,3 +34,15 @@ pages:
             css: 'sha256:8a18d53ba98bb57528beb2abc01847a058ac62a6256ca491e5c5df22333475a0'
             js: 'sha256:ea8382f69749af5501af7cdb29df5c3c49cfef2697610656ce01c30299ddd610'
         lastSyncedAt: 2026-12-17T06:33:41.503Z
+    -
+        pageId: 6afa573610e2e0001dc01afd
+        pageName: id
+        pathName: /home
+        pathId: 6afa555010e2e0001dc01ad4
+        localPath: Pages/-home/id
+        manageAtLocal: true
+        contentHash:
+            html: 'sha256:cbb69e8331e0e4f8c7ff7aa5c50b9fb74f44980242d0d4ea1dbdad2cc37381d7'
+            css: 'sha256:8a18d53ba98bb57528beb2abc01847a058ac62a6256ca491e5c5df22333475a0'
+            js: 'sha256:ea8382f69749af5501af7cdb29df5c3c49cfef2697610656ce01c30299ddd610'
+        lastSyncedAt: 2026-12-17T06:34:09.314Z
