@@ -18,10 +18,10 @@ pages:
         localPath: Pages/-home/en
         manageAtLocal: true
         contentHash:
-            html: 'sha256:16899957c934c5f1b9061423b00df03b71316d57d11a20a6a16c9fc4d33327d5'
+            html: 'sha256:b2eddf662da91f3942168f06256794a0b8e690e82bff60cfe6812f5ae6dec980'
             css: 'sha256:8a18d53ba98bb57528beb2abc01847a058ac62a6256ca491e5c5df22333475a0'
-            js: 'sha256:ea8382f69749af5501af7cdb29df5c3c49cfef2697610656ce01c30299ddd610'
-        lastSyncedAt: 2026-12-17T06:31:31.555Z
+            js: 'sha256:081ac55882449deb84b15316863b0fda6be1b228e74a0d3493c09d7d2f3296ae'
+        lastSyncedAt: 2026-12-17T07:07:50.966Z
     -
         pageId: 6afa54e810e2e0001dc01ac5
         pageName: zh
@@ -30,10 +30,10 @@ pages:
         localPath: Pages/-home/zh
         manageAtLocal: true
         contentHash:
-            html: 'sha256:8dd14c348c97db043d96f304b2ef71f214ba147ae7243a4de34197874d20544b'
+            html: 'sha256:197203af6e41ddb4ee0186ccb6c31c15bd748a92cbfe5bc810cb0ef5921304a7'
             css: 'sha256:8a18d53ba98bb57528beb2abc01847a058ac62a6256ca491e5c5df22333475a0'
-            js: 'sha256:ea8382f69749af5501af7cdb29df5c3c49cfef2697610656ce01c30299ddd610'
-        lastSyncedAt: 2026-12-17T06:33:41.503Z
+            js: 'sha256:081ac55882449deb84b15316863b0fda6be1b228e74a0d3493c09d7d2f3296ae'
+        lastSyncedAt: 2026-12-17T07:07:50.986Z
     -
         pageId: 6afa573610e2e0001dc01afd
         pageName: id
@@ -42,10 +42,10 @@ pages:
         localPath: Pages/-home/id
         manageAtLocal: true
         contentHash:
-            html: 'sha256:cbb69e8331e0e4f8c7ff7aa5c50b9fb74f44980242d0d4ea1dbdad2cc37381d7'
+            html: 'sha256:d437866b5c0265a707d2cd578961f1a0bb4854b0f8a32a5ccff0a0ef239cc79f'
             css: 'sha256:8a18d53ba98bb57528beb2abc01847a058ac62a6256ca491e5c5df22333475a0'
-            js: 'sha256:ea8382f69749af5501af7cdb29df5c3c49cfef2697610656ce01c30299ddd610'
-        lastSyncedAt: 2026-12-17T06:34:09.314Z
+            js: 'sha256:081ac55882449deb84b15316863b0fda6be1b228e74a0d3493c09d7d2f3296ae'
+        lastSyncedAt: 2026-12-17T07:07:51.001Z
     -
         pageId: 6b12756979f3f6001ed0e60f
         pageName: de
@@ -54,10 +54,10 @@ pages:
         localPath: Pages/-home/de
         manageAtLocal: true
         contentHash:
-            html: 'sha256:a338e31ea815d57045e3cada462a9d2b021877995d3a4d97c97539daa85d67b4'
+            html: 'sha256:6dc51d602938f54d48990abb4aa2a1375bb18aadfd46d700a451addb67bf0e9c'
             css: 'sha256:8a18d53ba98bb57528beb2abc01847a058ac62a6256ca491e5c5df22333475a0'
-            js: 'sha256:ea8382f69749af5501af7cdb29df5c3c49cfef2697610656ce01c30299ddd610'
-        lastSyncedAt: 2026-12-17T06:34:33.240Z
+            js: 'sha256:081ac55882449deb84b15316863b0fda6be1b228e74a0d3493c09d7d2f3296ae'
+        lastSyncedAt: 2026-12-17T07:07:51.018Z
     -
         pageId: 6b12aa5079f3f6001ed0e889
         pageName: ja
@@ -66,7 +66,19 @@ pages:
         localPath: Pages/-home/ja
         manageAtLocal: true
         contentHash:
-            html: 'sha256:a304b2a9ee3120af227db39b570c6968c6af25279cc02a5286f024851530faa0'
+            html: 'sha256:da45b0328687b4258af7cfe603f93885d371c5f859ba452838317167a09da8c8'
             css: 'sha256:8a18d53ba98bb57528beb2abc01847a058ac62a6256ca491e5c5df22333475a0'
-            js: 'sha256:ea8382f69749af5501af7cdb29df5c3c49cfef2697610656ce01c30299ddd610'
-        lastSyncedAt: 2026-12-17T06:34:54.813Z
+            js: 'sha256:081ac55882449deb84b15316863b0fda6be1b228e74a0d3493c09d7d2f3296ae'
+        lastSyncedAt: 2026-12-17T07:07:51.031Z
+    -
+        pageId: 6b24ac585ad99f001f71d05e
+        pageName: th
+        pathName: /home
+        pathId: 6afa555010e2e0001dc01ad4
+        localPath: Pages/-home/th
+        manageAtLocal: true
+        contentHash:
+            html: 'sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855'
+            css: 'sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855'
+            js: 'sha256:0484fc7b9053e7626891788d914d99f7a18e40c3fe3f7a6e5cc55371212781d1'
+        lastSyncedAt: 2026-12-18T03:45:38.677Z
