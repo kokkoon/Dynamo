@@ -44,73 +44,20 @@
           </div>
         </a>
 
-        <!-- Center: Desktop Navigation Links (with Products Dropdown) -->
-        <nav class="hidden xl:flex items-center gap-6 text-sm font-medium text-slate-600">
-          <!-- Products Dropdown 
-          <div class="relative group">
-            <a href="/page/products/en" class="inline-flex items-center gap-1 py-2 hover:text-brand-orange transition-colors font-semibold text-brand-navy">
-              <span>Products</span>
-              <svg class="w-3.5 h-3.5 text-slate-400 group-hover:text-brand-orange transition-transform group-hover:rotate-180" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7"/></svg>
-            </a>
-            <div class="hidden group-hover:block absolute left-0 top-full pt-1 w-60 z-50">
-              <div class="rounded-2xl bg-white shadow-xl border border-slate-200/90 py-2 text-xs font-semibold text-slate-700">
-                <a href="/page/products/en" class="block px-4 py-2.5 hover:bg-orange-50 hover:text-brand-orange">All Products Overview</a>
-                <a href="/page/products/en#kiosk" class="block px-4 py-2.5 hover:bg-orange-50 hover:text-brand-orange">Self-Service Kiosks</a>
-                <a href="/page/products/en#pos" class="block px-4 py-2.5 hover:bg-orange-50 hover:text-brand-orange">Dual-Screen &amp; Tablet POS</a>
-                <a href="/page/products/en#kds" class="block px-4 py-2.5 hover:bg-orange-50 hover:text-brand-orange">Kitchen Display (KDS) &amp; Signage</a>
-                <a href="/page/products/en#peripherals" class="block px-4 py-2.5 hover:bg-orange-50 hover:text-brand-orange">Printers, Scanners &amp; Peripherals</a>
-              </div>
-            </div>
-          </div>-->
-          <a href="/page/products/en" class="hover:text-brand-orange transition-colors">Products</a>
-          <a href="/page/home/en#suite" class="hover:text-brand-orange transition-colors">5-in-1 Suite</a>
-          <a href="/page/home/en#scale" class="hover:text-brand-orange transition-colors">AI &amp; Multi-Branch</a>
-          <a href="/page/home/en#byoh" class="hover:text-brand-orange transition-colors">BYOH</a>
-          <a href="/page/home/en#calculator" class="hover:text-brand-orange transition-colors">Savings Calculator</a>
+        <!-- Merchant-first navigation -->
+        <nav data-merchant-nav class="hidden xl:flex items-center gap-6 text-sm font-medium text-slate-600">
+          <a href="/page/home/en#hardware-bundles" class="hover:text-brand-orange transition-colors">Hardware Bundles</a>
+          <a href="/page/home/en#suite" class="hover:text-brand-orange transition-colors">Software</a>
+          <a href="/page/home/en#scale" class="hover:text-brand-orange transition-colors">Solutions</a>
+          <a href="/page/home/en#pricing" class="hover:text-brand-orange transition-colors">Pricing</a>
         </nav>
 
         <!-- Right Controls -->
         <div class="flex items-center gap-2 sm:gap-2.5 shrink-0">
 
-          <!-- UNIFIED LANGUAGE DROPDOWN (MOBILE & DESKTOP) -->
-          <div class="relative">
-            <button
-              type="button"
-              onclick="toggleLangDropdown()"
-              id="lang-dropdown-btn"
-              class="inline-flex items-center gap-1.5 px-3 py-1.5 sm:py-2 rounded-xl bg-slate-100 hover:bg-slate-200/80 border border-slate-200 text-xs font-bold text-brand-navy transition-colors"
-              aria-label="Select Language"
-            >
-              <span>🌐</span>
-              <span id="current-lang-label">EN</span>
-              <svg class="w-3.5 h-3.5 text-slate-500" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7"/></svg>
-            </button>
-
-            <div id="lang-dropdown-menu" class="hidden absolute right-0 mt-2 w-40 rounded-2xl bg-white shadow-xl border border-slate-200 py-1.5 z-50 text-xs font-semibold">
-              <button type="button" onclick="setLang('en')" id="lang-opt-en" class="w-full flex items-center justify-between px-3.5 py-2 hover:bg-slate-50 text-slate-700 transition-colors">
-                <span>English</span><span class="font-mono text-[10px] text-slate-400">EN</span>
-              </button>
-              <button type="button" onclick="setLang('zh')" id="lang-opt-zh" class="w-full flex items-center justify-between px-3.5 py-2 hover:bg-slate-50 text-slate-700 transition-colors">
-                <span>简体中文</span><span class="font-mono text-[10px] text-slate-400">ZH</span>
-              </button>
-              <button type="button" onclick="setLang('id')" id="lang-opt-id" class="w-full flex items-center justify-between px-3.5 py-2 hover:bg-slate-50 text-slate-700 transition-colors">
-                <span>Indonesia</span><span class="font-mono text-[10px] text-slate-400">ID</span>
-              </button>
-              <button type="button" onclick="setLang('de')" id="lang-opt-de" class="w-full flex items-center justify-between px-3.5 py-2 hover:bg-slate-50 text-slate-700 transition-colors">
-                <span>Deutsch</span><span class="font-mono text-[10px] text-slate-400">DE</span>
-              </button>
-              <button type="button" onclick="setLang('ja')" id="lang-opt-ja" class="w-full flex items-center justify-between px-3.5 py-2 hover:bg-slate-50 text-slate-700 transition-colors">
-                <span>日本語</span><span class="font-mono text-[10px] text-slate-400">JA</span>
-              </button>
-              <button type="button" onclick="setLang('th')" id="lang-opt-th" class="w-full flex items-center justify-between px-3.5 py-2 hover:bg-slate-50 text-slate-700 transition-colors">
-                <span>ไทย</span><span class="font-mono text-[10px] text-slate-400">TH</span>
-              </button>
-            </div>
-          </div>
-
-          <!-- Secondary Download Trigger (Desktop) -->
+          <!-- Free software shortcut (Desktop) -->
           <button onclick="openDownloadModal('apk')" class="hidden lg:inline-flex px-3.5 py-2 rounded-xl border border-slate-200 bg-white hover:bg-slate-50 text-brand-navy text-xs font-semibold whitespace-nowrap transition-all">
-            Download APK
+            Free Software
           </button>
 
           <!-- Primary Business Sign-Up CTA -->
@@ -136,34 +83,14 @@
     <div id="mobile-nav-drawer" class="hidden xl:hidden bg-white border-t border-slate-200/80 px-4 pt-3 pb-5 space-y-1.5 shadow-xl max-h-[82vh] overflow-y-auto">
       <a href="/page/home/en" onclick="toggleMobileMenu()" class="block px-3 py-2.5 rounded-xl text-sm font-semibold text-slate-700 hover:bg-slate-50">Home</a>
 
-      <!-- Expandable Products Accordion
-      <div class="rounded-xl bg-slate-50/70 border border-slate-100">
-        <button
-          type="button"
-          onclick="toggleMobileProductsSubmenu()"
-          class="w-full flex items-center justify-between px-3 py-2.5 text-sm font-bold text-brand-navy"
-        >
-          <span>Products</span>
-          <svg id="mobile-products-chevron" class="w-4 h-4 text-slate-500 transition-transform duration-200" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7"/></svg>
-        </button>
-        <div id="mobile-products-submenu" class="hidden pl-4 pr-2 pb-2.5 space-y-1 text-xs font-medium text-slate-600 border-t border-slate-200/60 pt-2">
-          <a href="/page/products/en" onclick="toggleMobileMenu()" class="block px-3 py-2 rounded-lg hover:bg-white hover:text-brand-orange font-semibold text-brand-orange">Overview (All Hardware &amp; Software)</a>
-          <a href="/page/products/en#kiosk" onclick="toggleMobileMenu()" class="block px-3 py-2 rounded-lg hover:bg-white hover:text-brand-orange">Self-Service Kiosk Terminals</a>
-          <a href="/page/products/en#pos" onclick="toggleMobileMenu()" class="block px-3 py-2 rounded-lg hover:bg-white hover:text-brand-orange">POS Machines &amp; Dual-Screen POS</a>
-          <a href="/page/products/en#kds" onclick="toggleMobileMenu()" class="block px-3 py-2 rounded-lg hover:bg-white hover:text-brand-orange">Kitchen Display (KDS) &amp; Digital Signage</a>
-          <a href="/page/products/en#peripherals" onclick="toggleMobileMenu()" class="block px-3 py-2 rounded-lg hover:bg-white hover:text-brand-orange">Thermal Printers &amp; POS Peripherals</a>
-        </div>
-      </div>-->
-
-      <a href="/page/home/en#suite" onclick="toggleMobileMenu()" class="block px-3 py-2.5 rounded-xl text-sm font-semibold text-slate-700 hover:bg-slate-50">5-in-1 Software Suite</a>
-      <a href="/page/home/en#scale" onclick="toggleMobileMenu()" class="block px-3 py-2.5 rounded-xl text-sm font-semibold text-slate-700 hover:bg-slate-50">AI Assistant &amp; Multi-Branch HQ</a>
-      <a href="/page/home/en#byoh" onclick="toggleMobileMenu()" class="block px-3 py-2.5 rounded-xl text-sm font-semibold text-slate-700 hover:bg-slate-50">Bring Your Own Hardware (BYOH)</a>
-      <a href="/page/home/en#calculator" onclick="toggleMobileMenu()" class="block px-3 py-2.5 rounded-xl text-sm font-semibold text-slate-700 hover:bg-slate-50">3-Year Savings Calculator</a>
-      <a href="/page/products/en" onclick="toggleMobileMenu()" class="block px-3 py-2.5 rounded-xl text-sm font-semibold text-slate-700 hover:bg-slate-50">Products</a>
+      <a href="/page/home/en#hardware-bundles" onclick="toggleMobileMenu()" class="block px-3 py-2.5 rounded-xl text-sm font-semibold text-slate-700 hover:bg-slate-50">Hardware Bundles</a>
+      <a href="/page/home/en#suite" onclick="toggleMobileMenu()" class="block px-3 py-2.5 rounded-xl text-sm font-semibold text-slate-700 hover:bg-slate-50">Software Suite</a>
+      <a href="/page/home/en#scale" onclick="toggleMobileMenu()" class="block px-3 py-2.5 rounded-xl text-sm font-semibold text-slate-700 hover:bg-slate-50">Solutions</a>
+      <a href="/page/home/en#pricing" onclick="toggleMobileMenu()" class="block px-3 py-2.5 rounded-xl text-sm font-semibold text-slate-700 hover:bg-slate-50">Pricing</a>
 
       <div class="pt-2.5 border-t border-slate-100 flex items-center gap-2">
         <button onclick="toggleMobileMenu(); openDownloadModal('apk');" class="flex-1 py-2.5 rounded-xl border border-slate-200 bg-slate-50 text-brand-navy text-xs font-bold">
-          📱 Download Android APK / Docker
+          Download Free Software
         </button>
       </div>
     </div>
@@ -172,7 +99,7 @@
   <div class="h-16 md:h-20"></div>
 
   <!-- =====================================================================
-       HERO SECTION + LIVE 4-SCREEN ORDER SYNC SANDBOX
+       HERO SECTION
   ====================================================================== -->
   <section class="relative overflow-hidden pt-10 pb-20 lg:pt-16 lg:pb-28 grid-pattern">
     <!-- Ambient Decorative Blobs -->
@@ -191,38 +118,46 @@
         </div>
 
         <h1 data-i18n="hero_title" class="font-display font-extrabold text-4xl sm:text-5xl lg:text-6xl tracking-tight text-brand-navy leading-[1.12]">
-          Run Your Entire Storefront on Any Screen. <span class="text-transparent bg-clip-text bg-gradient-to-r from-brand-orange to-amber-500">Free Forever.</span>
+          One complete POS system. <span class="text-transparent bg-clip-text bg-gradient-to-r from-brand-orange to-amber-500">Your hardware, your way.</span>
         </h1>
 
         <p data-i18n="hero_subtitle" class="mt-6 text-base sm:text-lg lg:text-xl text-slate-600 max-w-3xl mx-auto leading-relaxed">
-          Launch <strong>POS, Self-Service Kiosks, Scan-to-Order QR, Kitchen Display (KDS), and Digital Signage</strong> in minutes. Bring your own Android hardware—and scale seamlessly with our AI Menu Assistant and Multi-Branch HQ.
+          Buy a ready-to-run POS or self-service kiosk bundle, or install Dalemao free on compatible Android hardware you already own. Start taking orders without a per-terminal software license fee.
         </p>
 
         <!-- Primary & Secondary Hero Buttons -->
         <div class="mt-8 flex flex-col sm:flex-row items-center justify-center gap-4">
-          <a href="https://www.dalemao.com/web/page/public/sign-up" class="w-full sm:w-auto px-7 py-4 rounded-2xl bg-brand-orange hover:bg-brand-orangeHover text-white font-semibold text-base shadow-glow-orange flex items-center justify-center gap-2.5 transition-all hover:-translate-y-0.5">
-            <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M13 10V3L4 14h7v7l9-11h-7z"/></svg>
-            <span>Create Free Business Account</span>
+          <a href="#hardware-bundles" class="w-full sm:w-auto px-7 py-4 rounded-2xl bg-brand-orange hover:bg-brand-orangeHover text-white font-semibold text-base shadow-glow-orange flex items-center justify-center gap-2.5 transition-all hover:-translate-y-0.5">
+            <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M3 7h18M5 7l1 13h12l1-13M9 7V4h6v3"/></svg>
+            <span>Shop Hardware Bundles</span>
           </a>
 
           <button onclick="openDownloadModal('apk')" class="w-full sm:w-auto px-7 py-4 rounded-2xl bg-white hover:bg-slate-50 text-brand-navy font-semibold text-base border border-slate-200 shadow-sm flex items-center justify-center gap-2.5 transition-all">
             <svg class="w-5 h-5 text-slate-600" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M4 16v1a3 3 0 003 3h10a3 3 0 003-3v-1m-4-4l-4 4m0 0l-4-4m4 4V4"/></svg>
-            <span>Download APK / Self-Host</span>
+            <span>Download Free Software</span>
           </button>
         </div>
 
         <!-- Micro-Trust Highlights (Updated with Auto-Provisioning) -->
         <div class="mt-6 flex flex-wrap items-center justify-center gap-x-6 gap-y-2 text-xs sm:text-sm text-slate-500 font-medium">
-          <span class="flex items-center gap-1.5"><svg class="w-4 h-4 text-emerald-500" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/></svg> Instant auto-provisioned store tenant</span>
-          <span class="flex items-center gap-1.5"><svg class="w-4 h-4 text-emerald-500" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/></svg> Works offline on local LAN</span>
-          <span class="flex items-center gap-1.5"><svg class="w-4 h-4 text-emerald-500" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/></svg> PayNow, QRIS, LINE Pay, PromptPay &amp; Cards</span>
+          <span class="flex items-center gap-1.5"><svg class="w-4 h-4 text-emerald-500" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/></svg> POS, kiosk, QR ordering &amp; kitchen display</span>
+          <span class="flex items-center gap-1.5"><svg class="w-4 h-4 text-emerald-500" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/></svg> Free software core</span>
+          <span class="flex items-center gap-1.5"><svg class="w-4 h-4 text-emerald-500" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/></svg> Use compatible Android devices you own</span>
         </div>
       </div>
 
       <!-- =================================================================
            INTERACTIVE 4-SCREEN LIVE SYNC SANDBOX (WITH SCREEN HEADERS)
       ================================================================== -->
-      <div id="live-sandbox" class="mt-14 bg-white rounded-3xl border border-slate-200/90 shadow-soft p-4 sm:p-6 lg:p-8">
+      <details id="live-sandbox" class="group mt-10 bg-white rounded-3xl border border-slate-200/90 shadow-soft">
+        <summary class="flex cursor-pointer list-none items-center justify-between gap-4 rounded-3xl p-5 sm:px-7 sm:py-6 focus-visible:outline focus-visible:outline-2 focus-visible:outline-brand-orange">
+          <span>
+            <span class="block text-xs font-semibold uppercase tracking-widest text-brand-orange">Optional interactive demo</span>
+            <span class="mt-1 block font-display text-base font-bold text-brand-navy sm:text-lg">See one order move from kiosk to POS, kitchen, and pickup screen</span>
+          </span>
+          <span class="shrink-0 rounded-xl bg-slate-100 px-4 py-2 text-sm font-semibold text-brand-navy">Open live demo</span>
+        </summary>
+        <div class="border-t border-slate-100 p-4 sm:p-6 lg:p-8">
         <!-- Sandbox Header Bar -->
         <div class="flex flex-col md:flex-row md:items-center justify-between gap-4 pb-5 mb-6 border-b border-slate-100">
           <div>
@@ -498,7 +433,106 @@
           </div>
 
         </div>
+        </div>
+      </details>
+    </div>
+  </section>
+
+  <!-- =====================================================================
+       HARDWARE BUNDLES: MERCHANT-FRIENDLY STARTING POINTS
+  ====================================================================== -->
+  <section id="hardware-bundles" class="py-20 lg:py-28 bg-white border-y border-slate-200/80">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="max-w-3xl mx-auto text-center">
+        <span class="font-mono text-xs font-semibold uppercase tracking-widest text-brand-orange">HARDWARE THAT FITS YOUR SERVICE</span>
+        <h2 class="font-display font-extrabold text-3xl sm:text-4xl text-brand-navy mt-2">
+          Start with the setup your team needs.
+        </h2>
+        <p class="mt-3 text-slate-600 text-base sm:text-lg">
+          Explore common POS, self-service, and kitchen setups. Choose compatible hardware for your store, or use Android devices you already own.
+        </p>
       </div>
+
+      <div class="mt-10 grid grid-cols-1 md:grid-cols-3 gap-6">
+        <article class="flex flex-col rounded-3xl border border-slate-200 bg-slate-50 p-6 sm:p-7 shadow-sm">
+          <div class="flex items-center justify-between gap-3">
+            <span class="inline-flex h-12 w-12 items-center justify-center rounded-2xl bg-orange-100 text-2xl" aria-hidden="true">🧾</span>
+            <span class="rounded-full bg-white px-3 py-1 text-xs font-semibold text-slate-600 border border-slate-200">EXAMPLE SETUP</span>
+          </div>
+          <h3 class="mt-5 font-display text-xl font-bold text-brand-navy">Countertop POS setup</h3>
+          <p class="mt-2 text-sm leading-relaxed text-slate-600">A practical starting point for cafés, bakeries, and quick-service counters.</p>
+          <ul class="mt-5 space-y-2 text-sm text-slate-700">
+            <li class="flex gap-2"><span class="text-emerald-600">✓</span><span>Android POS terminal</span></li>
+            <li class="flex gap-2"><span class="text-emerald-600">✓</span><span>Receipt printer and cash-drawer options</span></li>
+            <li class="flex gap-2"><span class="text-emerald-600">✓</span><span>Pairs with Dalemao POS and QR-ordering software</span></li>
+          </ul>
+          <a href="/page/products/en#pos" class="mt-auto pt-6 font-semibold text-brand-blue hover:text-brand-orange">Explore POS hardware →</a>
+        </article>
+
+        <article class="flex flex-col rounded-3xl border border-slate-200 bg-slate-50 p-6 sm:p-7 shadow-sm">
+          <div class="flex items-center justify-between gap-3">
+            <span class="inline-flex h-12 w-12 items-center justify-center rounded-2xl bg-blue-100 text-2xl" aria-hidden="true">🖥️</span>
+            <span class="rounded-full bg-white px-3 py-1 text-xs font-semibold text-slate-600 border border-slate-200">EXAMPLE SETUP</span>
+          </div>
+          <h3 class="mt-5 font-display text-xl font-bold text-brand-navy">Self-service kiosk setup</h3>
+          <p class="mt-2 text-sm leading-relaxed text-slate-600">Give guests a clear way to browse and place orders at the counter.</p>
+          <ul class="mt-5 space-y-2 text-sm text-slate-700">
+            <li class="flex gap-2"><span class="text-emerald-600">✓</span><span>Countertop or floor-standing touchscreen options</span></li>
+            <li class="flex gap-2"><span class="text-emerald-600">✓</span><span>Optional scanner and receipt-printer options</span></li>
+            <li class="flex gap-2"><span class="text-emerald-600">✓</span><span>Pairs with Dalemao self-service ordering software</span></li>
+          </ul>
+          <a href="/page/products/en#kiosk" class="mt-auto pt-6 font-semibold text-brand-blue hover:text-brand-orange">Explore kiosk hardware →</a>
+        </article>
+
+        <article class="flex flex-col rounded-3xl border border-slate-200 bg-slate-50 p-6 sm:p-7 shadow-sm">
+          <div class="flex items-center justify-between gap-3">
+            <span class="inline-flex h-12 w-12 items-center justify-center rounded-2xl bg-amber-100 text-2xl" aria-hidden="true">👨‍🍳</span>
+            <span class="rounded-full bg-white px-3 py-1 text-xs font-semibold text-slate-600 border border-slate-200">EXAMPLE SETUP</span>
+          </div>
+          <h3 class="mt-5 font-display text-xl font-bold text-brand-navy">Kitchen display setup</h3>
+          <p class="mt-2 text-sm leading-relaxed text-slate-600">Route incoming orders to the kitchen and keep preparation status visible.</p>
+          <ul class="mt-5 space-y-2 text-sm text-slate-700">
+            <li class="flex gap-2"><span class="text-emerald-600">✓</span><span>Compatible kitchen display screen</span></li>
+            <li class="flex gap-2"><span class="text-emerald-600">✓</span><span>Optional mount or printer, depending on setup</span></li>
+            <li class="flex gap-2"><span class="text-emerald-600">✓</span><span>Pairs with Dalemao KDS order-sync software</span></li>
+          </ul>
+          <a href="/page/products/en#kds" class="mt-auto pt-6 font-semibold text-brand-blue hover:text-brand-orange">Explore kitchen hardware →</a>
+        </article>
+      </div>
+
+      <p class="mt-6 text-center text-xs leading-relaxed text-slate-500">
+        Examples are starting points, not fixed bundles. Confirm device compatibility, included accessories, availability, and pricing with the selected hardware listing.
+      </p>
+    </div>
+  </section>
+
+  <!-- =====================================================================
+       HOW IT WORKS
+  ====================================================================== -->
+  <section class="py-16 lg:py-20">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="max-w-3xl mx-auto text-center">
+        <span class="font-mono text-xs font-semibold uppercase tracking-widest text-brand-orange">GET STARTED YOUR WAY</span>
+        <h2 class="font-display font-extrabold text-3xl sm:text-4xl text-brand-navy mt-2">From setup to first order in three steps.</h2>
+      </div>
+      <div class="mt-10 grid grid-cols-1 md:grid-cols-3 gap-6">
+        <div class="rounded-2xl border border-slate-200 bg-white p-6">
+          <span class="font-mono text-sm font-bold text-brand-orange">01</span>
+          <h3 class="mt-3 font-display text-lg font-bold text-brand-navy">Choose your setup</h3>
+          <p class="mt-2 text-sm leading-relaxed text-slate-600">Pick a compatible POS, kiosk, or kitchen setup—or bring an Android device you already have.</p>
+        </div>
+        <div class="rounded-2xl border border-slate-200 bg-white p-6">
+          <span class="font-mono text-sm font-bold text-brand-orange">02</span>
+          <h3 class="mt-3 font-display text-lg font-bold text-brand-navy">Connect and configure</h3>
+          <p class="mt-2 text-sm leading-relaxed text-slate-600">Install Dalemao on supported hardware, connect your devices, and set up your store workflow.</p>
+        </div>
+        <div class="rounded-2xl border border-slate-200 bg-white p-6">
+          <span class="font-mono text-sm font-bold text-brand-orange">03</span>
+          <h3 class="mt-3 font-display text-lg font-bold text-brand-navy">Start taking orders</h3>
+          <p class="mt-2 text-sm leading-relaxed text-slate-600">Run your ordering flow with no per-terminal software license fee for the core software.</p>
+        </div>
+      </div>
+      <p class="mt-5 text-center text-xs text-slate-500">Device compatibility and any separate hardware, payment, cloud, or support costs depend on your setup.</p>
     </div>
   </section>
 
@@ -785,16 +819,36 @@
   <!-- =====================================================================
        INTERACTIVE 3-YEAR SAAS SAVINGS CALCULATOR
   ====================================================================== -->
-  <section id="calculator" class="py-20 lg:py-28 bg-white border-b border-slate-200/80">
+  <section id="pricing" class="py-20 lg:py-28 bg-white border-b border-slate-200/80">
+    <div id="calculator" class="scroll-mt-24"></div>
     <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
       <div class="text-center max-w-2xl mx-auto">
-        <span class="font-mono text-xs font-semibold uppercase tracking-widest text-brand-orange">STOP PAYING SOFTWARE RENT</span>
+        <span class="font-mono text-xs font-semibold uppercase tracking-widest text-brand-orange">CLEAR, SOFTWARE-FIRST PRICING</span>
         <h2 class="font-display font-extrabold text-3xl sm:text-4xl text-brand-navy mt-2">
-          Calculate Your 3-Year License Savings
+          Start with a $0 core software license.
         </h2>
         <p class="mt-3 text-slate-600">
-          Traditional POS vendors charge $100–$180/month per terminal plus add-on fees for Kiosk, QR Ordering, and KDS. With Dalemao, your core software license is $0.
+          Dalemao's core software license is $0. Hardware pricing depends on the selected device and configuration; check the current hardware listing for availability and price.
         </p>
+      </div>
+
+      <div class="mt-8 grid grid-cols-1 md:grid-cols-2 gap-4">
+        <div class="rounded-2xl border border-emerald-200 bg-emerald-50/70 p-5">
+          <div class="text-xs font-semibold uppercase tracking-wide text-emerald-800">Software</div>
+          <div class="mt-1 font-display text-lg font-bold text-brand-navy">$0 core software license</div>
+          <p class="mt-1 text-sm text-slate-600">No per-terminal license fee for the core POS, kiosk, QR-ordering, KDS, and digital-signage software.</p>
+        </div>
+        <div class="rounded-2xl border border-slate-200 bg-slate-50 p-5">
+          <div class="text-xs font-semibold uppercase tracking-wide text-slate-500">Hardware and services</div>
+          <div class="mt-1 font-display text-lg font-bold text-brand-navy">Choose what fits your setup</div>
+          <p class="mt-1 text-sm text-slate-600">Device, payment, cloud, installation, and support costs depend on your selected setup and provider.</p>
+          <a href="/page/products/en" class="mt-3 inline-block text-sm font-semibold text-brand-blue hover:text-brand-orange">Check hardware options and pricing →</a>
+        </div>
+      </div>
+
+      <div class="mt-12 text-center">
+        <h3 class="font-display text-xl font-bold text-brand-navy">See an illustrative software-cost comparison</h3>
+        <p class="mt-2 text-sm text-slate-600">Adjust the number of screens to compare against one example subscription rate. Actual plans vary.</p>
       </div>
 
       <div class="mt-10 rounded-3xl bg-slate-50 border border-slate-200 p-6 sm:p-10 shadow-soft">
@@ -829,9 +883,9 @@
 
             <div class="grid grid-cols-2 gap-4 pt-2">
               <div class="p-4 rounded-2xl bg-white border border-slate-200">
-                <div class="text-xs text-slate-500">Typical SEA POS SaaS</div>
+                <div class="text-xs text-slate-500">Illustrative POS subscription</div>
                 <div class="font-mono font-bold text-lg text-slate-400 line-through mt-1" id="competitor-cost">$17,280</div>
-                <div class="text-[11px] text-slate-400 mt-0.5">~$120/screen/mo × 36 mos</div>
+                <div class="text-[11px] text-slate-400 mt-0.5">Assumes $120/screen/month × 36 months</div>
               </div>
               <div class="p-4 rounded-2xl bg-orange-50/70 border border-brand-orange/30">
                 <div class="text-xs font-semibold text-brand-orange">Dalemao Freeware Core</div>
@@ -843,7 +897,7 @@
 
           <!-- Right Highlight Result -->
           <div class="lg:col-span-5 rounded-2xl bg-gradient-to-br from-brand-navy to-blue-950 text-white p-6 sm:p-8 text-center shadow-lg">
-            <div class="text-xs font-mono uppercase tracking-wider text-amber-300">Estimated 3-Year Savings</div>
+            <div class="text-xs font-mono uppercase tracking-wider text-amber-300">Illustrative 3-Year Software Savings</div>
             <div class="font-display font-extrabold text-4xl sm:text-5xl text-white mt-2" id="total-savings">
               $17,280
             </div>
@@ -856,6 +910,9 @@
           </div>
         </div>
       </div>
+      <p class="mt-4 text-center text-xs leading-relaxed text-slate-500">
+        Estimate compares software subscription cost only and is not a guaranteed saving. It excludes hardware, payment processing, cloud, installation, and support costs; actual plans vary.
+      </p>
     </div>
   </section>
 

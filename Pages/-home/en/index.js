@@ -214,7 +214,7 @@
       }
     });
 
-    // 2. Ensure localized "Products" link exists in desktop <nav> on all 6 pages
+    // 2. Add a localized Products link unless the page defines its own navigation
     const nav = header.querySelector('nav');
     const productLabels = {
       en: 'Products',
@@ -224,7 +224,11 @@
       ja: '製品一覧',
       th: 'ผลิตภัณฑ์',
     };
-    if (nav && !nav.querySelector(`a[href*="/page/products/"]`)) {
+    if (
+      nav &&
+      !nav.hasAttribute('data-merchant-nav') &&
+      !nav.querySelector(`a[href*="/page/products/"]`)
+    ) {
       const prodLink = document.createElement('a');
       prodLink.href = `/page/products/${currentLang}`;
       prodLink.className = 'hover:text-brand-orange transition-colors font-semibold text-brand-navy';
@@ -255,7 +259,7 @@
     }
   };
 
-  syncActiveLangButton();
+  syncActiveLangDropdown();
 
   // -----------------------------------------------------------------------
   // 2. SMART AUTO-HIDE HEADER & MOBILE MENU CONTROLS
